@@ -47,7 +47,7 @@ This project shows how I analyzed and visualized a **Digital Wallet dataset** fr
 ## 🔎 How to view 
 - See screenshots [Dashboard Screenshot](https://github.com/user-attachments/assets/2f7bd254-6ee3-4b11-a8d4-b03d61662d14)
 - View Dashboard [Power BI Dashboard](https://app.powerbi.com/groups/me/reports/a37da585-8201-46d0-a44f-d552d9968c85/884b5befa07c4ec3945c?experience=power-bi)
-- SQL Analysis [[ANALYSIS]([url](https://github.com/JaemiInsights/Digital-Wallet/blob/main/Digital%20wallet%20dashboard/sql/analysis.sql))]
+- SQL Analysis [ANALYSIS]([url](https://github.com/JaemiInsights/Digital-Wallet/blob/main/Digital%20wallet%20dashboard/sql/analysis.sql))
 ## 💡 Key Insights
 1. **High Dependency on Mobile Devices**
    - Majority of transactions happen via **mobile devices**
